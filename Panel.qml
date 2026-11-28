@@ -302,9 +302,8 @@ Panel {
     id: button
     anchors.fill: parent
     bar: root.bar
-    text: vertical
-      ? root.batteryIcon()
-      : Math.round(root.batteryFraction * 100) + "% " + root.batteryIcon()
+    text: root.batteryIcon()
+    labelText: vertical ? "" : Math.round(root.batteryFraction * 100) + "%"
     slotSize: Style.bar.iconSlot * (vertical ? 1 : 2)
     tooltipText: ""
     onPressed: function() {
